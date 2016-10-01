@@ -52,7 +52,7 @@ awk -F: '{print $2}' rutas | awk -F\" '{print $2}'
 
 # Archivos GeoJSON
 
-- En OverPass Turbo, hacer la siguiente busqueda por cada ruta. Suponiendo que la ruta comienza con A1, hacer la busqueda con "A1 "
+- En OverPass Turbo, hacer la siguiente busqueda por cada ruta. Suponiendo que la ruta comienza con A1, hacer la busqueda con "A1 ". Buscar cada sentido (ida y despues vuelta)
 
 ````
 /* Explicitly the bus routes */
@@ -70,3 +70,11 @@ out meta;
 ````
 
 - Mas informacion de OverPass QL http://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL
+- Una vez se ha obtenido una ruta en un sentido, guardarla por medio de Export, y seleccionar GeoJSON.
+- Mover el archivo geojson a extra/data y ponerle como nombre el codigo de la ruta.
+
+# Generar sitio
+
+- Ubicarse en el directorio root del proyecto
+- Ejecutar pelica
+- Tomar todo lo del directorio output y publicarlo
