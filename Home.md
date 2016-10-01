@@ -29,10 +29,21 @@ out meta;
 grep name rutasDuitama.geojson | sort | uniq > names
 ````
 
-    - Editar el archivo y dejar solo las rutas
+  - Editar el archivo y dejar solo las rutas
 
 ````
 awk -F: '{print $2}' rutas | awk -F\" '{print $2}'
 ````
 
-    - Tomar los codigos de las rutas
+  - Tomar los codigos de las rutas
+
+- Editar el archivo index.html
+  - themes/mombacho/templates/index.html
+  - Buscar el area donde estan las rutas, alrededor de la linea 83
+  - Borrar las rutas existentes, 45 lineas (hasta las 127), dejando una de ejemplo
+  - Adicionar tantas lineas como rutas nuevas
+  - Cambiar los nombres y los archivos a las nuevas rutas
+    - Hay varios tipos de rutas: lines-northern, lines-principal, lines-eastern, lines-western, lines-central, lines-southern
+    - Si no se sabe seleccionar, dejar todas en principal.
+    - Ademas, hay una opcion bus-line-link-double
+    - Poner el id, el nombre del link y el nombre del archivo.
