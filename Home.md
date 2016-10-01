@@ -37,6 +37,8 @@ awk -F: '{print $2}' rutas | awk -F\" '{print $2}'
 
   - Tomar los codigos de las rutas
 
+# Index.html
+
 - Editar el archivo index.html
   - themes/mombacho/templates/index.html
   - Buscar el area donde estan las rutas, alrededor de la linea 83
@@ -47,3 +49,24 @@ awk -F: '{print $2}' rutas | awk -F\" '{print $2}'
     - Si no se sabe seleccionar, dejar todas en principal.
     - Ademas, hay una opcion bus-line-link-double
     - Poner el id, el nombre del link y el nombre del archivo.
+
+# Archivos GeoJSON
+
+- En OverPass Turbo, hacer la siguiente busqueda por cada ruta. Suponiendo que la ruta comienza con A1, hacer la busqueda con "A1 "
+
+````
+/* Explicitly the bus routes */
+(
+  .c;
+  relation
+    [route=bus]
+  [name~"^A1 "]
+    
+  ({{bbox}});
+  way(r);
+  node(w);
+);
+out meta;
+````
+
+- Mas informacion de OverPass QL http://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL
