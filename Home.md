@@ -72,6 +72,12 @@ out meta;
 - Mas informacion de OverPass QL http://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL
 - Una vez se ha obtenido una ruta en un sentido, guardarla por medio de Export, y seleccionar GeoJSON.
 - Mover el archivo geojson a extra/data y ponerle como nombre el codigo de la ruta.
+- Revisar que todos los archivos GeoJSON tienen los valores necesarios, bajo features.properties.@relations.reltags:
+  - from
+  - ref
+  - operator
+  - to
+    - Para corregir esto se puede modificar el archivo, pero aun mejor modificar OpenStreetMap para que futuras importanciones traigan la modificacion.
 
 # Generar sitio
 
