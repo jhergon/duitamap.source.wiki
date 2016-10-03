@@ -82,5 +82,9 @@ out meta;
 # Generar sitio
 
 - Ubicarse en el directorio root del proyecto
-- Ejecutar pelica
+- Ejecutar pelican
 - Tomar todo lo del directorio output y publicarlo
+
+# Generar Token para push automatico
+- Seguir la instrucciones de https://gist.github.com/vidavidorra/548ffbcdae99d752da02
+- Al crear el token que tenga la opcion public repo
