@@ -72,6 +72,8 @@ out meta;
 - Mas informacion de OverPass QL http://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL
 - Una vez se ha obtenido una ruta en un sentido, guardarla por medio de Export, y seleccionar GeoJSON.
 - Mover el archivo geojson a extra/data y ponerle como nombre el codigo de la ruta.
+- Cambiar el nombre del archivo exportado (export.geojson) al nombre de ruta XX-1.geojson.
+- Normalmente una ruta es en ambos sentidos, por lo que el sentido opuesto se guarda con XX-2.geojson
 - Revisar que todos los archivos GeoJSON tienen los valores necesarios, bajo features.properties.@relations.reltags:
   - from
   - ref
@@ -79,12 +81,27 @@ out meta;
   - to
     - Para corregir esto se puede modificar el archivo, pero aun mejor modificar OpenStreetMap para que futuras importanciones traigan la modificacion.
 
+# Libreria public-transport.js
+
+- Esta libreria tiene todo el secreto para publicar las rutas. Se debe remplazar la de Mapanica por del repositorio, para que acepte GeoJSON generados por OverPass turbo.
+
 # Generar sitio
 
 - Ubicarse en el directorio root del proyecto
+- Modificar el archivo pelicanconf.py
+  - Indicar en este archivo la ruta del sitio, por ejemplo SITEURL = 'https://jhergon.github.io'
 - Ejecutar pelican
 - Tomar todo lo del directorio output y publicarlo
 
-# Generar Token para push automatico
-- Seguir la instrucciones de https://gist.github.com/vidavidorra/548ffbcdae99d752da02
-- Al crear el token que tenga la opcion public repo
+# Publicacion automatica
+
+- Generar un archivo .travis.yml como el del repositorio
+- Generar un token en GitHub: https://github.com/settings/tokens
+  - Seleccionar public repo
+- Desde una consola con travis generar el token de Travis, copiando la informacion de GitHub.
+
+  travis encrypt GH_TOKEN=XXXXX
+
+  - Seguir la instrucciones de https://gist.github.com/vidavidorra/548ffbcdae99d752da02
+- Crear un archivo deploy.sh como el del repositorio
+- Crear un archivo requirement.txt igual del del repositorio
