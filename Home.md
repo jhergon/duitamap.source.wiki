@@ -50,6 +50,11 @@ awk -F: '{print $2}' rutas | awk -F\" '{print $2}'
     - Ademas, hay una opcion bus-line-link-double
     - Poner el id, el nombre del link y el nombre del archivo.
 
+# Personalizacion Web
+
+En el archivo themes/mombacho/templates/partial/header.html cambiar el nombre de la pagina
+
+
 # Archivos GeoJSON
 
 - En OverPass Turbo, hacer la siguiente busqueda por cada ruta. Suponiendo que la ruta comienza con A1, hacer la busqueda con "A1 ". Buscar cada sentido (ida y despues vuelta)
@@ -90,6 +95,7 @@ out meta;
 - Ubicarse en el directorio root del proyecto
 - Modificar el archivo pelicanconf.py
   - Indicar en este archivo la ruta del sitio, por ejemplo SITEURL = 'https://jhergon.github.io'
+  - Cambiar el nombre del subtitulo
 - Ejecutar pelican
 - Tomar todo lo del directorio output y publicarlo
 
