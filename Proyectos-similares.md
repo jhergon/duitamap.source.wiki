@@ -4,5 +4,6 @@ Aquí se describen unos proyectos similares
 * Mapanica - Managua, Nicaragua.
 * Xalapa, Mexico
 * Duitama, Colombia - Leonardo Gutierrez
+* Digital Matatus - Nairobi, Kenia
 
 http://bit.ly/OpenTransport_Draft
