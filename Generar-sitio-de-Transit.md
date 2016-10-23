@@ -60,10 +60,10 @@ grep 'name\|ref\|route' allRoutes.geojson > routesCodes
   - Borrar las rutas existentes, 45 lineas (hasta las 127), dejando una de ejemplo
   - Adicionar tantas lineas como rutas nuevas
   - Cambiar los nombres y los archivos a las nuevas rutas
-    - Hay varios tipos de rutas: lines-northern, lines-principal, lines-eastern, lines-western, lines-central, lines-southern
-    - Si no se sabe seleccionar, dejar todas en principal.
-    - Ademas, hay una opcion bus-line-link-double
     - Poner el id, el nombre del link y el nombre del archivo.
+    - Hay varios tipos de rutas (color): lines-northern, lines-principal, lines-eastern, lines-western, lines-central, lines-southern
+    - Si no se sabe seleccionar el tipo de ruta, dejar todas en principal.
+    - Ademas, hay una opcion bus-line-link-double
 
 # Personalizacion Web
 
