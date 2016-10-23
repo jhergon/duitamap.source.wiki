@@ -116,6 +116,8 @@ out meta;
 
 # Publicacion automatica
 
+- Configurar Travis-CI para que pueda acceder al repositorio. Si es una organización nueva, será necesario otorgarle permisos
+  - https://travis-ci.org/profile/angoca
 - Generar un archivo .travis.yml como el del repositorio
 - Generar un token en GitHub: https://github.com/settings/tokens
   - Seleccionar public repo
