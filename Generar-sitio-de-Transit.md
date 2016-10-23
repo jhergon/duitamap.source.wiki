@@ -5,6 +5,7 @@ Etapas para crear pagina
 - Se puede crear una organización para que se pueda publicar en un subdominio.
 - Crear un repositorio para la página destino con el nombre .github.io. Si es una organización llamada myorg, entonces crear un repositorio llamado:
   - myorg.github.io
+  - En el momento de crear el repositorio, crear el archivo README, con cualquier contenido.
 
 # Repositorio source
 
