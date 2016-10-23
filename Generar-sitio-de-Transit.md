@@ -127,6 +127,7 @@ out meta;
 
   - Seguir la instrucciones de https://gist.github.com/vidavidorra/548ffbcdae99d752da02
 - Crear un archivo deploy.sh como el del repositorio
+  - Cambiar el repositorio destino en la variable TARGET
 - Crear un archivo requirement.txt igual del del repositorio
 
 # Mas información
