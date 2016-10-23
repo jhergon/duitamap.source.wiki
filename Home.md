@@ -9,3 +9,9 @@ Equipo
 
 * Andres Gomez Casanova @angoca
 * Jose Armando Hernandez @jhergon
+
+Comunidades usando el Proyecto Curuba
+
+* BogoMap http://bogomap.github.io/
+* DuitaMap https://jhergon.github.io/
+* UniAndesMap https://uniandesmap.github.io/
