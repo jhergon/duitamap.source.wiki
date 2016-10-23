@@ -1,6 +1,7 @@
 Etapas para crear pagina
 
-- Clonar xamanu/mapanica-rutas en un nuevo repositorio o crear un branch en uno ya clonado
+- Clonar xamanu/mapanica-rutas en un nuevo repositorio o crear un branch en uno ya clonado.
+  - También se puede clonar este repositorio directamente.
 - Definir el punto central del mapa, en la parte de initialize map
   - Archivo themes/mombacho/static/js/public-transport.js
   - Se pueden obtener las coordenadas a partir de OSM, haciendo zoom a la zona de interes y tomar los valores de la URL
