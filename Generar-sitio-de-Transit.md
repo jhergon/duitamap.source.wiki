@@ -2,9 +2,11 @@ Etapas para crear pagina
 
 - Clonar xamanu/mapanica-rutas en un nuevo repositorio o crear un branch en uno ya clonado.
   - También se puede clonar este repositorio directamente.
-- Definir el punto central del mapa, en la parte de initialize map
-  - Archivo themes/mombacho/static/js/public-transport.js
+- Definir el punto central del mapa con su zoom, en la parte de initialize map
   - Se pueden obtener las coordenadas a partir de OSM, haciendo zoom a la zona de interes y tomar los valores de la URL
+  - Archivo themes/mombacho/static/js/public-transport.js
+    - Línea 39: center: [5.829,-73.029],
+    - Ajustar el zoom en la línea siguiente.
 - Encontrar las rutas de la zona http://overpass-turbo.eu/
   - Ejecutar el siguiente query en OverPass-QL
 
