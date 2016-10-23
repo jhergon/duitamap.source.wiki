@@ -102,7 +102,8 @@ out meta;
 
 # Libreria public-transport.js
 
-- Esta libreria tiene todo el secreto para publicar las rutas. Se debe remplazar la de Mapanica por del repositorio, para que acepte GeoJSON generados por OverPass turbo.
+- Esta librería tiene todo el secreto para publicar las rutas. Se debe remplazar la de Mapanica por del repositorio, para que acepte GeoJSON generados por OverPass turbo.
+  - No es necesario si se clona este repositorio
 
 # Generar sitio
 
