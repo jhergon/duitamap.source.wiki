@@ -29,7 +29,7 @@ out meta;
     - Esta parte se puede filtrar mas, para solo obtener las rutas que estan mas mapeadas, por ejemplo de mas de 5 KM
 
 ````
-grep name rutasDuitama.geojson | sort | uniq > names
+grep name export.geojson | sort | uniq > names
 ````
 
   - Editar el archivo y dejar solo las rutas
