@@ -39,15 +39,15 @@ grep name allRoutes.geojson | sort | uniq > routesNames
 ````
 
   - Editar el archivo y dejar solo las rutas
+
+````
+awk -F: '{print $2}' routesNames | awk -F\" '{print $2}'
+````
+
   - También se puede editar por medio de los códigos
 
 ````
 grep 'name\|ref\|route' allRoutes.geojson > routesCodes
-````
-
-
-````
-awk -F: '{print $2}' routesNames | awk -F\" '{print $2}'
 ````
 
   - Tomar los codigos de las rutas
