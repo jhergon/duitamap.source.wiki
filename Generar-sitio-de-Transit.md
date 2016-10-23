@@ -1,7 +1,17 @@
 Etapas para crear pagina
 
+# Creación repositorio para destino de website
+
+- Se puede crear una organización para que se pueda publicar en un subdominio.
+- Crear un repositorio para la página destino con el nombre .github.io. Si es una organización llamada myorg, entonces crear un repositorio llamado:
+  - myorg.github.io
+
+# Repositorio source
+
 - Clonar xamanu/mapanica-rutas en un nuevo repositorio o crear un branch en uno ya clonado.
   - También se puede clonar este repositorio directamente.
+  - Si se creó una organización, crear el repositorio llamado
+    - myorg.github.io-source
 - Definir el punto central del mapa con su zoom, en la parte de initialize map
   - Se pueden obtener las coordenadas a partir de OSM, haciendo zoom a la zona de interes y tomar los valores de la URL
   - Archivo themes/mombacho/static/js/public-transport.js
