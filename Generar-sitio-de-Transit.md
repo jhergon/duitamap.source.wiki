@@ -32,16 +32,22 @@ mv export.geojson allRoutes.geojson
 ````
 
   - Con el archivo generado, se hace un filtrado para sacar las rutas de la zona
-    - Esta parte se puede filtrar mas, para solo obtener las rutas que estan mas mapeadas, por ejemplo de mas de 5 KM
+    - Esta parte se puede filtrar mas, para solo obtener las rutas que están más mapeadas, por ejemplo de mas de 5 KM
 
 ````
-grep name allRoutes.geojson | sort | uniq > names
+grep name allRoutes.geojson | sort | uniq > routesNames
 ````
 
   - Editar el archivo y dejar solo las rutas
+  - También se puede editar por medio de los códigos
 
 ````
-awk -F: '{print $2}' rutas | awk -F\" '{print $2}'
+grep 'name\|ref\|route' allRoutes.geojson > routesCodes
+````
+
+
+````
+awk -F: '{print $2}' routesNames | awk -F\" '{print $2}'
 ````
 
   - Tomar los codigos de las rutas
